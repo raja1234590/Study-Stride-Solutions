@@ -1,0 +1,97 @@
+/* Floating chat toggle button */
+.chat-toggle-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #2563eb; /* Blue */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+.chat-toggle-btn:hover {
+  background: #1e40af; /* Darker blue */
+}
+
+/* Chatbox container */
+.chatbox {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 320px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.chatbox-header {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Messages area */
+.chatbox-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  max-height: 300px;
+}
+
+/* Chat bubbles */
+.chat-message {
+  margin: 8px 0;
+}
+.chat-message.user {
+  text-align: right;
+}
+.chat-message.bot {
+  text-align: left;
+}
+.chat-bubble {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 15px;
+  max-width: 80%;
+}
+.chat-message.user .chat-bubble {
+  background: #2563eb;
+  color: white;
+}
+.chat-message.bot .chat-bubble {
+  background: #f1f1f1;
+  color: #333;
+}
+
+/* Input area */
+.chatbox-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+.chatbox-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+.chatbox-input button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.chatbox-input button:hover {
+  background: #1e40af;
+}
